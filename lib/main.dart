@@ -128,7 +128,7 @@ class _QuizPageState extends State<QuizPage> {
             ),
           ),
         ),
-        // Score Keeper Tracker Section
+        // Score Keeper Tracker Section.
         Wrap(
           children: scoreKeeper,
         )
